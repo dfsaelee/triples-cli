@@ -1,5 +1,5 @@
 # triples-cli
-Ever want to watch the latest TripleS content without moving away from your command line, in a quick, cached, API-limited way? This is for you... (cricket noises)
+Ever want to watch the latest TripleS content without moving away from your command line, in a quick, cached, API-limited way? This is for you.
 
 ## Installation / Setup
 Make sure you have Go installed
@@ -16,7 +16,7 @@ Verify Installation
 which triples
 ```
 
-If `triples` is not found, may have to change add GO's bin dir to path by editing `~/.zshrc` or ``/.bashrc`
+If `triples` is not found, add Go's bin directory to your PATH in `~/.zshrc` or `~/.bashrc`:
 ```
 export PATH="$HOME/go/bin:$PATH"
 ```
@@ -28,9 +28,10 @@ export YOUTUBE_API_KEY=<YOUR_API_KEY>
 ```
 
 ## Usage
-With the absence of the `-s` flag, the terminal goes into interactive mode. Use `j` to scroll through more older videos up to 50 for the specified channel. Use `k` to scroll throuhg previous videos scrolled up to the newest. Use `q` to exit. 
+Without the `-s` flag, triples runs in interactive mode. Press `j` to browse older videos (up to 50), `k` to return toward the newest video, and `q` to quit.
 
-Flags
+![Terminal recording of triples interactive mode](docs/terminal-demo.gif)
+
 ## Command-Line Flags
 
 | Flag | Description | Default |
