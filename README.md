@@ -1,5 +1,7 @@
 # triples-cli
-Ever want to watch the latest TripleS content without moving away from your command line, in a quick, cached, API-limited way? This is for you.
+Ever want to watch the latest TripleS content without moving away from your command line, in a quick, cached, API-limited way? This is for you... (cricket noises)
+
+![Terminal recording of triples interactive mode](docs/terminal-demo.gif)
 
 ## Installation / Setup
 Make sure you have Go installed
@@ -29,8 +31,6 @@ export YOUTUBE_API_KEY=<YOUR_API_KEY>
 
 ## Usage
 Without the `-s` flag, triples runs in interactive mode. Press `j` to browse older videos (up to 50), `k` to return toward the newest video, and `q` to quit.
-
-![Terminal recording of triples interactive mode](docs/terminal-demo.gif)
 
 ## Command-Line Flags
 
